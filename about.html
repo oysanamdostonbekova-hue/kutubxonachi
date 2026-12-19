@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kutubxona haqida — ZiyoKutub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-intro {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 36px;
+            margin-bottom: 32px;
+            box-shadow: var(--shadow-sm);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+            align-items: center;
+        }
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+        .about-stat-box {
+            background: var(--bg-tertiary);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+        .about-stat-box h3 {
+            font-size: 1.9rem;
+            color: var(--accent-gold);
+            margin-bottom: 4px;
+        }
+        .about-stat-box p {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">Z</span> Ziyo<span>Kutub</span></a>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="catalog.html">Katalog</a></li>
+                    <li><a href="borrow.html">Berish/Qaytarish</a></li>
+                    <li><a href="readers.html">O'quvchilar</a></li>
+                    <li><a href="compare.html">Qoidalar</a></li>
+                    <li><a href="about.html" class="active">Biz haqimizda</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Rejimni almashtirish">🌙</button>
+                <a href="login.html" class="btn btn-primary btn-sm">Kirish</a>
+                <button class="burger-btn" id="burger-btn" aria-label="Menyu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="container">
+            <h1>Kutubxona haqida</h1>
+            <p>Maqsadimiz — mutolaa madaniyatini rivojlantirish va kutubxona xizmatini hamma uchun qulay qilish</p>
+        </div>
+    </div>
+
+    <main class="section">
+        <div class="container">
+            <div class="about-intro">
+                <div>
+                    <h2 style="margin-bottom: 14px;">ZiyoKutub — zamonaviy axborot-kutubxona markazi</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 14px;">
+                        Bizning kutubxonamiz o'quvchilar, talabalar va barcha kitobxonlar uchun qog'ozbozliksiz, tezkor va qulay xizmat ko'rsatish maqsadida raqamlashtirilgan. Bu yerda nafaqat bosma kitoblarni olish, balki ularni onlayn varaqalab o'qish ham mumkin.
+                    </p>
+                    <p style="color: var(--text-secondary);">
+                        Barcha kitoblar katalogi, o'quvchilar bazasi hamda berish-qaytarish jarayonlari yagona tizimda aniq va shaffof yuritiladi.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="about-stat-box">
+                        <h3>12+</h3>
+                        <p>Asosiy kitoblar</p>
+                    </div>
+                    <div class="about-stat-box">
+                        <h3>7+</h3>
+                        <p>Turli janrlar</p>
+                    </div>
+                    <div class="about-stat-box">
+                        <h3>14 kun</h3>
+                        <p>Foydalanish muddati</p>
+                    </div>
+                    <div class="about-stat-box">
+                        <h3>24/7</h3>
+                        <p>Onlayn katalog</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="feature-icon">🎯</div>
+                    <h3 style="margin-bottom: 10px;">Maqsadimiz</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">
+                        O'quv yurtlari va shahar kutubxonalaridagi qog'ozbozlikni kamaytirib, kitob aylanishini to'liq raqamlashtirish va kitobxonlarga tezkor xizmat ko'rsatish.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="feature-icon">📌</div>
+                    <h3 style="margin-bottom: 10px;">Imkoniyatlarimiz</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">
+                        Tezkor elektron katalog, onlayn kitob o'qish (reader), o'quvchilar kartotekasi, berish-qaytarish nazorati va avtomatik jarima hisoblash.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="feature-icon">🕒</div>
+                    <h3 style="margin-bottom: 10px;">Ish vaqti</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">
+                        <strong>Dush–Juma:</strong> 08:30 – 18:00<br>
+                        <strong>Shanba:</strong> 09:00 – 15:00<br>
+                        <strong>Yakshanba:</strong> Dam olish kuni
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">© 2026 ZiyoKutub. Barcha huquqlar himoyalangan.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onlayn kitob o'qish — ZiyoKutub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .reader-wrapper {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+        .book-page-box {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 48px 44px;
+            min-height: 460px;
+            box-shadow: var(--shadow-md);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+        .book-page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 14px;
+            margin-bottom: 24px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        .book-page-content {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.18rem;
+            line-height: 1.9;
+            color: var(--text-primary);
+            flex: 1;
+            white-space: pre-line;
+        }
+        .book-page-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--border-color);
+            padding-top: 18px;
+            margin-top: 28px;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .reader-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        @media (max-width: 600px) {
+            .book-page-box {
+                padding: 28px 20px;
+            }
+            .book-page-content {
+                font-size: 1.05rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">Z</span> Ziyo<span>Kutub</span></a>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="catalog.html" class="active">Katalog</a></li>
+                    <li><a href="borrow.html">Berish/Qaytarish</a></li>
+                    <li><a href="readers.html">O'quvchilar</a></li>
+                    <li><a href="compare.html">Taqqoslash</a></li>
+                    <li><a href="about.html">Loyiha haqida</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Rejimni almashtirish">🌙</button>
+                <a href="login.html" class="btn btn-primary btn-sm">Kirish</a>
+                <button class="burger-btn" id="burger-btn" aria-label="Menyu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container reader-wrapper">
+            <div class="reader-controls">
+                <a href="catalog.html" class="btn btn-outline btn-sm">← Katalogga qaytish</a>
+                <div style="display:flex; gap:8px; align-items:center;">
+                    <button id="font-dec" class="btn btn-outline btn-sm" title="Shriftni kichiklashtirish">A-</button>
+                    <button id="font-inc" class="btn btn-outline btn-sm" title="Shriftni kattalashtirish">A+</button>
+                </div>
+            </div>
+
+            <div class="book-page-box">
+                <div class="book-page-header">
+                    <span id="reader-book-title">Kitob nomi</span>
+                    <span id="reader-book-author">Muallif</span>
+                </div>
+
+                <div class="book-page-content" id="reader-page-text">
+                    Yuklanmoqda...
+                </div>
+
+                <div class="book-page-footer">
+                    <button id="prev-page-btn" class="btn btn-secondary btn-sm">← Oldingi sahifa</button>
+                    <span id="page-indicator" style="font-weight:600; font-size:0.95rem;">1 / 1</span>
+                    <button id="next-page-btn" class="btn btn-primary btn-sm">Keyingi sahifa →</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">© 2026 ZiyoKutub. Barcha huquqlar himoyalangan.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

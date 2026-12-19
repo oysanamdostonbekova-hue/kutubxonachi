@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin kirish — ZiyoKutub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .auth-wrapper {
+            min-height: calc(100vh - 76px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            background: radial-gradient(circle at top right, rgba(13, 27, 42, 0.14), transparent 45%),
+                        radial-gradient(circle at bottom left, rgba(198, 156, 78, 0.14), transparent 45%);
+        }
+        .auth-card {
+            width: 100%;
+            max-width: 440px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            padding: 36px 32px;
+            box-shadow: 0 20px 45px rgba(13, 27, 42, 0.12);
+        }
+        .auth-badge {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 16px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #0D1B2A, #C69C4E);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 8px 20px rgba(13, 27, 42, 0.25);
+        }
+        .auth-header { text-align: center; margin-bottom: 26px; }
+        .auth-header h2 { font-size: 1.7rem; margin-bottom: 6px; }
+        .auth-header p { color: var(--text-secondary); font-size: 0.92rem; }
+        .auth-card .form-group {
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 8px !important;
+            margin-bottom: 18px !important;
+        }
+        .auth-card label {
+            display: block !important;
+            font-weight: 600 !important;
+            font-size: 0.9rem !important;
+            color: var(--text-primary) !important;
+        }
+        .auth-card .form-control {
+            width: 100% !important;
+            height: 48px !important;
+            padding: 12px 14px !important;
+            border: 1.5px solid var(--border-color) !important;
+            border-radius: 10px !important;
+            font-size: 0.95rem !important;
+            background: var(--bg-primary) !important;
+            color: var(--text-primary) !important;
+            box-sizing: border-box !important;
+        }
+        .auth-card .form-control:focus {
+            outline: none !important;
+            border-color: #0D1B2A !important;
+            box-shadow: 0 0 0 3px rgba(13, 27, 42, 0.18) !important;
+        }
+        .auth-btn {
+            width: 100%;
+            height: 48px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 10px;
+            margin-top: 6px;
+            background: #0D1B2A !important;
+            color: #FFFFFF !important;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">Z</span> Ziyo<span>Kutub</span></a>
+            <div class="nav-actions">
+                <a href="index.html" class="btn btn-outline btn-sm">Bosh sahifa</a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Rejimni almashtirish">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-wrapper">
+        <div class="auth-card">
+            <div class="auth-badge">⚙️</div>
+            <div class="auth-header">
+                <h2>Admin panelga kirish</h2>
+                <p>Faqat tizim administratori uchun</p>
+            </div>
+
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-email">Admin Login / Email</label>
+                    <input type="text" id="admin-email" class="form-control" placeholder="admin@ziyokutub.uz" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-pass">Parol</label>
+                    <input type="password" id="admin-pass" class="form-control" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn auth-btn">Admin sifatida kirish</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            sessionStorage.setItem('zk_role', 'admin');
+            showToast('Admin panelga xush kelibsiz!');
+            setTimeout(() => window.location.href = 'admin.html', 800);
+        });
+    </script>
+</body>
+</html>

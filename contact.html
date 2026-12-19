@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aloqa — ZiyoKutub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-card .form-group {
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 8px !important;
+            margin-bottom: 18px !important;
+            width: 100% !important;
+        }
+        .contact-card label {
+            display: block !important;
+            font-weight: 600 !important;
+            font-size: 0.95rem !important;
+            color: var(--text-primary) !important;
+            margin: 0 !important;
+        }
+        .contact-card .form-control {
+            width: 100% !important;
+            padding: 12px 14px !important;
+            border: 1px solid #cbd5e1 !important;
+            border-radius: 8px !important;
+            font-size: 1rem !important;
+            box-sizing: border-box !important;
+            display: block !important;
+            background: var(--bg-primary) !important;
+            color: var(--text-primary) !important;
+        }
+        .contact-card textarea.form-control {
+            min-height: 130px !important;
+            resize: vertical !important;
+        }
+        .contact-card .form-control:focus {
+            outline: none !important;
+            border-color: var(--accent-gold) !important;
+            box-shadow: 0 0 0 3px rgba(198, 156, 78, 0.2) !important;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">Z</span> Ziyo<span>Kutub</span></a>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="catalog.html">Katalog</a></li>
+                    <li><a href="borrow.html">Berish/Qaytarish</a></li>
+                    <li><a href="readers.html">O'quvchilar</a></li>
+                    <li><a href="compare.html">Taqqoslash</a></li>
+                    <li><a href="about.html">Loyiha haqida</a></li>
+                    <li><a href="contact.html" class="active">Aloqa</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Rejimni almashtirish">🌙</button>
+                <a href="login.html" class="btn btn-primary btn-sm">Kirish</a>
+                <button class="burger-btn" id="burger-btn" aria-label="Menyu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="container">
+            <h1>Biz bilan bog'laning</h1>
+            <p>Savol va takliflaringiz bo'lsa, quyidagi shaklni to'ldiring</p>
+        </div>
+    </div>
+
+    <main class="section">
+        <div class="container" style="max-width:680px;">
+            <div class="card contact-card">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="c-name">Ismingiz</label>
+                        <input type="text" id="c-name" class="form-control" placeholder="Ismingizni kiriting" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="c-email">Email manzilingiz</label>
+                        <input type="email" id="c-email" class="form-control" placeholder="email@mail.uz" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="c-msg">Xabaringiz</label>
+                        <textarea id="c-msg" rows="5" class="form-control" placeholder="Xabaringizni bu yerga yozing..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Xabarni yuborish</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">© 2026 ZiyoKutub. Barcha huquqlar himoyalangan.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boshqaruv paneli — ZiyoKutub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">Z</span> Ziyo<span>Kutub</span></a>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="catalog.html">Katalog</a></li>
+                    <li><a href="borrow.html">Berish/Qaytarish</a></li>
+                    <li><a href="readers.html">O'quvchilar</a></li>
+                    <li><a href="compare.html">Taqqoslash</a></li>
+                    <li><a href="about.html">Loyiha haqida</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                    <li><a href="admin.html" class="active">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Rejimni almashtirish">🌙</button>
+                <a href="login.html" class="btn btn-primary btn-sm">Chiqish</a>
+                <button class="burger-btn" id="burger-btn" aria-label="Menyu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="container">
+            <h1>Boshqaruv paneli (Admin)</h1>
+            <p>Kitoblarni qo'shish, tahrirlash, o'chirish va statistika</p>
+        </div>
+    </div>
+
+    <main class="section">
+        <div class="container">
+            <div class="card" style="margin-bottom:32px;">
+                <h2 style="margin-bottom:18px;">Kitob qo'shish / tahrirlash</h2>
+                <form id="admin-book-form" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:14px;">
+                    <input type="hidden" id="edit-book-id">
+                    <input type="text" id="a-title" class="form-control" placeholder="Kitob nomi" required>
+                    <input type="text" id="a-author" class="form-control" placeholder="Muallif" required>
+                    <select id="a-genre" class="form-control">
+                        <option value="Badiiy">Badiiy</option>
+                        <option value="Tarixiy">Tarixiy</option>
+                        <option value="Dasturlash">

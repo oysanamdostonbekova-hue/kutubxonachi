@@ -1,0 +1,165 @@
+\<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZiyoKutub — Kutubxonani Avtomatlashtirish Tizimi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .site-footer {
+            background: #0D1B2A !important;
+            color: #E2E8F0 !important;
+            padding: 52px 0 24px !important;
+            margin-top: 64px !important;
+            width: 100% !important;
+        }
+        .site-footer .footer-grid {
+            display: grid !important;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
+            gap: 32px !important;
+            margin-bottom: 36px !important;
+        }
+        .site-footer h4 {
+            color: #C69C4E !important;
+            margin-bottom: 14px !important;
+            font-size: 1.15rem !important;
+        }
+        .site-footer p {
+            color: #CBD5E1 !important;
+            font-size: 0.94rem !important;
+            line-height: 1.6 !important;
+        }
+        .site-footer ul {
+            list-style: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+        .site-footer ul li {
+            margin-bottom: 8px !important;
+            font-size: 0.94rem !important;
+            color: #E2E8F0 !important;
+            list-style: none !important;
+        }
+        .site-footer ul a {
+            color: #CBD5E1 !important;
+            text-decoration: none !important;
+        }
+        .site-footer ul a:hover {
+            color: #C69C4E !important;
+        }
+        .site-footer .footer-bottom {
+            text-align: center !important;
+            padding-top: 20px !important;
+            border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+            font-size: 0.88rem !important;
+            color: #94A3B8 !important;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">Z</span> Ziyo<span>Kutub</span></a>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="active">Bosh sahifa</a></li>
+                    <li><a href="catalog.html">Katalog</a></li>
+                    <li><a href="borrow.html">Berish/Qaytarish</a></li>
+                    <li><a href="readers.html">O'quvchilar</a></li>
+                    <li><a href="compare.html">Qoidalar</a></li>
+                    <li><a href="about.html">Biz haqimizda</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Rejimni almashtirish">🌙</button>
+                <a href="login.html" class="btn btn-primary btn-sm">Kirish</a>
+                <button class="burger-btn" id="burger-btn" aria-label="Menyu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Kutubxonangizni <span>raqamli</span> va zamonaviy boshqaring</h1>
+            <p>ZiyoKutub — kitoblar katalogi, o'quvchilar bazasi, onlayn mutolaa hamda kitob berish-qaytarish jarayonlarini avtomatlashtiruvchi yagona platforma.</p>
+            <div class="hero-buttons">
+                <a href="catalog.html" class="btn btn-primary">Katalogni ko'rish</a>
+                <a href="compare.html" class="btn btn-outline" style="color:#fff; border-color:#fff;">Qoidalar va yangiliklar</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-books">0</div>
+                    <div class="stat-label">Jami kitoblar</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-readers">0</div>
+                    <div class="stat-label">Faol o'quvchilar</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-borrowed">0</div>
+                    <div class="stat-label">Berilgan kitoblar</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-genres">0</div>
+                    <div class="stat-label">Turli janrlar</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Yangi adabiyotlar</span>
+                <h2>So'nggi qo'shilgan kitoblar</h2>
+                <p>Kutubxona fondiga yaqinda kelgan eng sara asarlar bilan tanishing</p>
+            </div>
+            <div class="grid-4" id="latest-books"></div>
+            <div style="text-align:center; margin-top:40px;">
+                <a href="catalog.html" class="btn btn-secondary">Barcha kitoblarni ko'rish</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>ZiyoKutub</h4>
+                    <p>Kutubxona jarayonlarini raqamlashtirish va boshqarish uchun zamonaviy veb-platforma.</p>
+                </div>
+                <div>
+                    <h4>Sahifalar</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalog.html">Kitoblar katalogi</a></li>
+                        <li><a href="borrow.html">Berish va qaytarish</a></li>
+                        <li><a href="readers.html">O'quvchilar</a></li>
+                        <li><a href="compare.html">Qoidalar va yangiliklar</a></li>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Aloqa</h4>
+                    <ul class="footer-links">
+                        <li>📍 Andijon shahri, O'zbekiston</li>
+                        <li>📞 +998 74 223 45 67</li>
+                        <li>✉️ info@ziyokutub.uz</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2026 ZiyoKutub. Barcha huquqlar himoyalangan.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog — ZiyoKutub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .filter-bar {
+            display: grid !important;
+            grid-template-columns: 2fr 1fr 1fr !important;
+            gap: 16px !important;
+            background: var(--bg-secondary) !important;
+            padding: 20px !important;
+            border-radius: 12px !important;
+            border: 1px solid var(--border-color) !important;
+            box-shadow: var(--shadow-sm) !important;
+            margin-bottom: 24px !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+        }
+        .filter-bar .form-control {
+            width: 100% !important;
+            height: 46px !important;
+            padding: 10px 14px !important;
+            border: 1px solid #cbd5e1 !important;
+            border-radius: 8px !important;
+            font-size: 0.95rem !important;
+            box-sizing: border-box !important;
+            display: block !important;
+            background: var(--bg-primary) !important;
+            color: var(--text-primary) !important;
+        }
+        .filter-bar .form-control:focus {
+            outline: none !important;
+            border-color: var(--accent-gold) !important;
+            box-shadow: 0 0 0 3px rgba(198, 156, 78, 0.2) !important;
+        }
+        #catalog-count {
+            font-weight: 600 !important;
+            color: var(--text-secondary) !important;
+            margin-bottom: 20px !important;
+            font-size: 0.95rem !important;
+        }
+        @media (max-width: 768px) {
+            .filter-bar {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">Z</span> Ziyo<span>Kutub</span></a>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="catalog.html" class="active">Katalog</a></li>
+                    <li><a href="borrow.html">Berish/Qaytarish</a></li>
+                    <li><a href="readers.html">O'quvchilar</a></li>
+                    <li><a href="compare.html">Taqqoslash</a></li>
+                    <li><a href="about.html">Loyiha haqida</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Rejimni almashtirish">🌙</button>
+                <a href="login.html" class="btn btn-primary btn-sm">Kirish</a>
+                <button class="burger-btn" id="burger-btn" aria-label="Menyu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="container">
+            <h1>Kitoblar katalogi</h1>
+            <p>O'zingizga kerakli kitobni nomi, muallifi yoki janri bo'yicha toping</p>
+        </div>
+    </div>
+
+    <main class="section">
+        <div class="container">
+            <div class="filter-bar">
+                <input type="text" id="search-input" class="form-control" placeholder="Kitob nomi, muallif yoki ISBN bo'yicha qidirish...">
+                <select id="genre-filter" class="form-control">
+                    <option value="">Barcha janrlar</option>
+                </select>
+                <select id="author-filter" class="form-control">
+                    <option value="">Barcha mualliflar</option>
+                </select>
+            </div>
+
+            <p id="catalog-count">Topilgan kitoblar: 0 ta</p>
+
+            <div class="grid-4" id="catalog-grid"></div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">© 2026 ZiyoKutub. Barcha huquqlar himoyalangan.</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
